@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-numpy python3-pytest
+      - name: Test
+        run: /usr/bin/python3 -m pytest -v
+      - name: Benchmark
+        run: PYTHONPATH=. /usr/bin/python3 examples/benchmark.py

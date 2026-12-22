@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urdf-fk"
+version = "0.1.0"
+description = "Forward kinematics from a URDF in pure Python + NumPy: where a frame is, from the joint values, without /tf"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["urdf_fk"]

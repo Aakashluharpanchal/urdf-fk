@@ -1,7 +1,7 @@
 # urdf-fk
 
 [![CI](https://github.com/Aakashluharpanchal/urdf-fk/actions/workflows/ci.yml/badge.svg)](https://github.com/Aakashluharpanchal/urdf-fk/actions/workflows/ci.yml)
-[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
+[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-0275fa.svg)](LICENSE)
 
 Forward kinematics from a URDF in one small file of Python and NumPy. It
 tells you where a frame of the robot is from the joint values alone, so a
@@ -82,3 +82,7 @@ shift.
 Apache-2.0 ([LICENSE](LICENSE)). `tests/ur5_kinematics.urdf` holds the
 UR5's joint origins as ROS-Industrial's `ur_description` (BSD 3-Clause)
 gives them.
+
+---
+
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-dark.png"><img src="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-light.png" width="14" alt=""></picture> <b>Aakash Luharpanchal</b> · robotics engineer · maker of <a href="https://github.com/Aakashluharpanchal/robot-process-studio">Robot Process Studio</a> · <a href="https://aakashluharpanchal.github.io">aakashluharpanchal.github.io</a></sub>
